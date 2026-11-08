@@ -1,4 +1,4 @@
-const CURRENT_VERSION = '0.4.2'
+const CURRENT_VERSION = '0.4.3'
 
 export const RELEASE = {
   version: CURRENT_VERSION,
